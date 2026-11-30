@@ -14,6 +14,11 @@
   <meta property="og:title" content="Altus Bağcılar Servisi | STS Teknik Servis">
   <meta property="og:description" content="Altus marka beyaz eşyalar için Bağcılar ve yakın çevresinde bağımsız özel servis bilgisi. Cihaz ve arıza detayları için arayın.">
   <meta property="og:url" content="https://www.bagcilararcelikservisi.online/altus-bagcilar-servisi/">
+  <meta property="og:image" content="https://www.bagcilararcelikservisi.online/assets/images/altus-bagcilar-servisi-header.webp">
+  <meta property="og:image:alt" content="Bağcılar Altus Servisi; Altus beyaz eşya cihazları ve tamir hizmetleri">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.bagcilararcelikservisi.online/assets/images/altus-bagcilar-servisi-header.webp">
+  <link rel="preload" as="image" href="/assets/images/altus-bagcilar-servisi-header.webp" fetchpriority="high">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <style>
@@ -25,6 +30,9 @@
     .altus-logo svg{width:54px;height:54px;flex:none}
     .altus-logo-word{font-size:clamp(2.1rem,6vw,3.4rem);line-height:.9;font-weight:950;letter-spacing:-.055em}
     .altus-logo-caption{font-size:.76rem;letter-spacing:.14em;color:#555;font-weight:700}
+    .altus-header-visual{width:100%;margin:0 auto;background:#fff;}
+    .altus-header-visual .container{padding-top:1rem;padding-bottom:0;}
+    .altus-header-visual img{display:block;width:100%;height:auto;max-width:100%;aspect-ratio:2/1;object-fit:contain;border-radius:18px;}
     .altus-hero{background:linear-gradient(125deg,#fff 0%,#fff4fa 56%,#ffe2f1 100%);padding:clamp(2.5rem,7vw,5.5rem) 0}
     .altus-hero-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(240px,.75fr);gap:2rem;align-items:center}
     .altus-kicker{color:var(--altus-dark);font-weight:800;letter-spacing:.11em;font-size:.78rem;text-transform:uppercase}
@@ -69,7 +77,7 @@
     .altus-bottom h2{font-size:clamp(1.5rem,3vw,2.2rem);margin:.2rem 0 .7rem}
     .altus-bottom p{color:#e4e9ec;line-height:1.7}
     .altus-bottom .altus-kicker{color:#ff9ccc}
-    @media(max-width:800px){.altus-hero-grid,.altus-two{grid-template-columns:1fr}.altus-device-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:800px){.altus-header-visual .container{padding-top:.65rem}.altus-header-visual img{border-radius:12px}.altus-hero-grid,.altus-two{grid-template-columns:1fr}.altus-device-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:540px){.altus-device-grid,.altus-facts{grid-template-columns:1fr}.altus-brand-panel{padding:.8rem 0}.altus-logo-word{font-size:2.2rem}}
   </style>
   <script type="application/ld+json">
@@ -94,7 +102,8 @@
         "description":"Bağcılar ve yakın çevresindeki uygun adreslerde Altus marka beyaz eşyalar için bağımsız özel servis hizmeti. Adres ve randevu uygunluğu önceden teyit edilir.",
         "areaServed":{"@type":"AdministrativeArea","name":"Bağcılar ve yakın çevresi, İstanbul"},
         "provider":{"@id":"https://www.bagcilararcelikservisi.online/#localbusiness"},
-        "telephone":"+90-212-515-15-92"
+        "telephone":"+90-212-515-15-92",
+        "image":"https://www.bagcilararcelikservisi.online/assets/images/altus-bagcilar-servisi-header.webp"
       },
       {
         "@type":"BreadcrumbList",
@@ -137,7 +146,8 @@
   </div></header>
   <main id="icerik">
     <nav class="product-breadcrumb container" aria-label="Sayfa konumu"><a href="/">Ana Sayfa</a><span aria-hidden="true">›</span><span aria-current="page">Altus Bağcılar Servisi</span></nav>
-    <div class="altus-top"><div class="container altus-brand-panel">
+    <section class="altus-header-visual" aria-label="Altus servis tanıtım görseli"><div class="container"><img src="/assets/images/altus-bagcilar-servisi-header.webp" alt="Bağcılar Altus Servisi: buzdolabı, çamaşır makinesi, bulaşık makinesi, kurutma makinesi, derin dondurucu ve ankastre fırın tamiri" width="1536" height="768" loading="eager" fetchpriority="high" decoding="async"></div></section>
+    <div class="altus-top" hidden><div class="container altus-brand-panel">
       <div class="altus-logo" role="img" aria-label="Altus marka logosu">
         <svg viewBox="0 0 68 68" aria-hidden="true"><path d="M8 15h43v43H8z" fill="none" stroke="currentColor" stroke-width="7"/><path d="m13 34 13 17L61 5" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span class="altus-logo-word">ALTUS</span>
